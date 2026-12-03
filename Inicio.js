@@ -1,9 +1,14 @@
+import React, { useState } from 'react';
+import { View, Button, Text } from 'react-native';
+import * as Location from 'expo-location';
+
 export default function Inicio({ onLocalizar }) {
   const [msg, setMsg] = useState('');
 
   async function buscar() {
     try {
-      const { status } = await Location.requestForegroundPermissionsAsync();
+      const { status } =
+        await Location.requestForegroundPermissionsAsync();
 
       if (status !== 'granted') {
         setMsg('Permissão negada.');
@@ -12,7 +17,7 @@ export default function Inicio({ onLocalizar }) {
 
       const pos = await Location.getCurrentPositionAsync({});
       onLocalizar(pos.coords);
-    } catch {
+    } catch (error) {
       setMsg('Erro ao buscar localização.');
     }
   }
