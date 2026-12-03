@@ -1,2 +1,14 @@
-# Minha-Localizacao
-Aplicativo mobile desenvolvido em React Native com Expo, utilizando geolocalização para identificar e exibir a latitude e longitude do usuário.
+# Minha Localização
+
+Aplicativo desenvolvido para identificar e apresentar a localização do usuário.
+
+## Objetivo
+Facilitar o acesso às informações de localização de forma simples e prática.
+
+## Tecnologias utilizadas
+- JavaScript
+- React Native
+- Expo
+
+## Status do projeto
+Em desenvolvimento.
